@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:grass_block"
+  },
+  "result": {
+    "id": "tierracesped:grass_stairs",
+    "count": 4
+  }
+}

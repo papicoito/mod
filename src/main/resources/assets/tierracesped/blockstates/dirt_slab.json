@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "tierracesped:block/dirt_slab"
+    },
+    "type=top": {
+      "model": "tierracesped:block/dirt_slab_top"
+    },
+    "type=double": {
+      "model": "tierracesped:block/dirt_slab_double"
+    }
+  }
+}
